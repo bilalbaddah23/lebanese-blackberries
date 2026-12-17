@@ -1,36 +1,88 @@
 {
   "brand": "Lebanese Blackberries",
+  "contactMode": "marketplace",
+  "phone": "",
+  "displayPhone": "",
+  "instagram": "",
+  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=lebanese-blackberries",
+  "category": "Blackberry collection",
+  "tagline": "Beyond the berry",
+  "intro": "Explore blackberries by the box, seedless jam by the jar and honey from blackberry blossoms.",
+  "about": "Lebanese Blackberries offers syrups, honey, jams and fresh fruit, made in Lebanon. Every product is listed on Made by Nature, ready to order.",
+  "hours": "",
+  "hero": "/images/blackberry-syrup-bottle-lebanese-blackber.jpg",
+  "story": "/images/blackberry-blossom-honey-jar-lebanese-blackber.jpg",
+  "galleryImages": [],
   "products": [
     {
-      "title": "Syrup Blackberry (Bottle) \u2013 Lebanese Blackberries",
-      "url": "https://madebynaturelb.com/shop/blackberry-syrup-bottle-lebanese-blackber/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/10/Syrup-Blackberry-Bottle-Lebanese-Blackberries-1.jpg",
-      "price": "7.00",
-      "file": "blackberry-syrup-bottle-lebanese-blackber.jpg"
+      "id": "syrup-blackberry-bottle",
+      "name": "Syrup Blackberry (Bottle)",
+      "collection": "Syrups",
+      "audience": "Discover",
+      "family": "",
+      "description": "Syrup Blackberry (Bottle), from Lebanese Blackberries. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 7.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/blackberry-syrup-bottle-lebanese-blackber.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/blackberry-syrup-bottle-lebanese-blackber/"
     },
     {
-      "title": "Honey Blackberry Blossom (Jar) \u2013 Lebanese Blackberries",
-      "url": "https://madebynaturelb.com/shop/blackberry-blossom-honey-jar-lebanese-blackber/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/10/Honey-Blackberry-Blossom-Jar-Lebanese-Blackberries-scaled.jpg",
-      "price": "15.00",
-      "file": "blackberry-blossom-honey-jar-lebanese-blackber.jpg"
+      "id": "honey-blackberry-blossom-jar",
+      "name": "Honey Blackberry Blossom (Jar)",
+      "collection": "Honey",
+      "audience": "Discover",
+      "family": "",
+      "description": "Honey Blackberry Blossom (Jar), from Lebanese Blackberries. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 15.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/blackberry-blossom-honey-jar-lebanese-blackber.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/blackberry-blossom-honey-jar-lebanese-blackber/"
     },
     {
-      "title": "Blackberry Seedless Jam (Jar) \u2013 Lebanese Blackberries",
-      "url": "https://madebynaturelb.com/shop/blackberry-jam-jar-lebanese-blackberries/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/Blackberry-Seedless-Jam-Jar-Lebanese-Blackberries-scaled.jpg",
-      "price": "16.00",
-      "file": "blackberry-jam-jar-lebanese-blackberries.jpg"
+      "id": "blackberry-seedless-jam-jar",
+      "name": "Blackberry Seedless Jam (Jar)",
+      "collection": "Jams",
+      "audience": "Discover",
+      "family": "",
+      "description": "Blackberry Seedless Jam (Jar), from Lebanese Blackberries. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 16.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/blackberry-jam-jar-lebanese-blackberries.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/blackberry-jam-jar-lebanese-blackberries/"
     },
     {
-      "title": "Blackberry (Box) \u2013 Lebanese Blackberries",
-      "url": "https://madebynaturelb.com/shop/blackberry-%d8%aa%d9%88%d8%aa-box-lebanese-blackberries/",
-      "image": "https://madebynaturelb.com/wp-content/uploads/2023/08/2389001390-1.jpg",
-      "price": "12.00",
-      "file": "blackberries-box.jpg"
+      "id": "blackberry-box",
+      "name": "Blackberry (Box)",
+      "collection": "Fresh fruit",
+      "audience": "Discover",
+      "family": "",
+      "description": "Blackberry (Box), from Lebanese Blackberries. Order it on Made by Nature: tap Buy now, choose the quantity and check out.",
+      "notes": [],
+      "price": 12.0,
+      "sizes": [
+        "Confirm with store"
+      ],
+      "images": [
+        "/images/blackberries-box.jpg"
+      ],
+      "source": "https://madebynaturelb.com/shop/blackberry-%d8%aa%d9%88%d8%aa-box-lebanese-blackberries/"
     }
   ],
-  "currency": "USD",
-  "checked": "2026-12-16",
-  "marketplace": "https://madebynaturelb.com/shop/?filter_brands=lebanese-blackberries"
+  "services": [],
+  "branches": []
 }
